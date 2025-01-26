@@ -1,0 +1,1 @@
+The design will loosely follow [this Figma project](https://www.figma.com/design/u9JX7meJfuntgwNW1Zvlul/Chord-visualiser?node-id=0-1&t=1HtB3hKwlPHL1WvL-1).
